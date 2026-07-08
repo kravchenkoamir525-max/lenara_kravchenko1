@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ленара Кравченко | Психолог</title>
+
+    <meta
+      name="description"
+      content="Профессиональная психологическая помощь. Индивидуальные консультации, когнитивно-поведенческая терапия, кризисная психология."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="grain"></div>
+    <div class="cursor"></div>
+
+    <header>
+      <nav class="navbar">
+        <div class="logo"><span>Ленара</span></div>
+
+        <ul class="nav-links">
+          <li><a href="#hero" data-i18n="nav.home">Главная</a></li>
+          <li><a href="#about" data-i18n="nav.about">Обо мне</a></li>
+          <li><a href="#services" data-i18n="nav.services">Услуги</a></li>
+          <li><a href="#process" data-i18n="nav.process">Консультации</a></li>
+          <li><a href="#reviews" data-i18n="nav.reviews">Отзывы</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Контакты</a></li>
+        </ul>
+
+        <div class="nav-controls">
+          <div class="lang-switch" id="langSwitch">
+            <button type="button" data-lang="ru" class="lang-btn is-active">RU</button>
+            <button type="button" data-lang="uz" class="lang-btn">UZ</button>
+            <button type="button" data-lang="en" class="lang-btn">EN</button>
+          </div>
+          <button id="theme-toggle" aria-label="Переключить тему">🌙</button>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero" id="hero">
+      <div class="hero-left">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Индивидуальная психотерапия · онлайн</p>
+        <h1>
+          <span data-i18n="hero.title1">Психолог</span>
+          <br />
+          <span class="accent-word">Ленара Кравченко</span>
+        </h1>
+
+        <p class="lede" data-i18n="hero.lede">
+          Безопасное пространство для изменений, восстановления внутреннего
+          равновесия и личностного роста.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#contact" class="primary-btn" data-i18n="hero.cta1">Записаться</a>
+          <a href="#about" class="secondary-btn" data-i18n="hero.cta2">Подробнее</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="breath-ring" aria-hidden="true"></div>
+        <div class="glass-card">
+          <img src="./assets/FOT04402 copy (1).jpg" alt="Ленара Кравченко" />
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 60" preserveAspectRatio="none">
+        <path d="M0,30 C150,60 350,0 600,30 C850,60 1050,0 1200,30" />
+      </svg>
+    </div>
+
+    <section class="stats">
+      <div class="stat">
+        <h2>100+</h2>
+        <p data-i18n="stats.sessions">Консультаций</p>
+      </div>
+      <div class="stat">
+        <h2>5+</h2>
+        <p data-i18n="stats.years">Лет практики</p>
+      </div>
+      <div class="stat">
+        <h2 data-i18n="stats.onlineVal">Online</h2>
+        <p data-i18n="stats.online">По всему Ташкенту</p>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="section-title">
+        <p class="eyebrow" data-i18n="about.eyebrow">Обо мне</p>
+        <h2 data-i18n="about.title">Почему выбирают меня</h2>
+        <p data-i18n="about.sub">
+          Профессиональная психологическая помощь, основанная на современных
+          научных подходах и уважительном отношении к каждому человеку.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="assets/photo_2026-07-06_17-49-45.jpg" alt="Ленара Кравченко" />
+        </div>
+
+        <div class="about-text">
+          <h3 data-i18n="about.heading">Пространство, где вас услышат</h3>
+          <p data-i18n="about.text">
+            Моя цель — создать безопасное пространство, где вы сможете открыто
+            говорить о своих переживаниях, найти внутренние ресурсы и выстроить
+            путь к желаемым изменениям.
+          </p>
+
+          <ul>
+            <li data-i18n="about.li1">Индивидуальный подход</li>
+            <li data-i18n="about.li2">Конфиденциальность</li>
+            <li data-i18n="about.li3">Современные методы терапии</li>
+            <li data-i18n="about.li4">Онлайн консультации</li>
+            <li data-i18n="about.li5">Комфортная атмосфера</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 60" preserveAspectRatio="none">
+        <path d="M0,30 C150,0 350,60 600,30 C850,0 1050,60 1200,30" />
+      </svg>
+    </div>
+
+    <section id="services" class="services">
+      <div class="section-title">
+        <p class="eyebrow" data-i18n="services.eyebrow">Услуги</p>
+        <h2 data-i18n="services.title">Направления работы</h2>
+        <p data-i18n="services.sub">Основные направления психологической помощи.</p>
+      </div>
+
+      <div class="service-grid">
+        <div class="service-card">
+          <h3 data-i18n="services.s1.title">Индивидуальная консультация</h3>
+          <p data-i18n="services.s1.text">Поддержка в сложных жизненных ситуациях.</p>
+        </div>
+        <div class="service-card">
+          <h3 data-i18n="services.s2.title">Работа с тревогой</h3>
+          <p data-i18n="services.s2.text">Освоение техник управления тревожностью.</p>
+        </div>
+        <div class="service-card">
+          <h3 data-i18n="services.s3.title">Стресс и выгорание</h3>
+          <p data-i18n="services.s3.text">Восстановление внутреннего ресурса.</p>
+        </div>
+        <div class="service-card">
+          <h3 data-i18n="services.s4.title">Самооценка</h3>
+          <p data-i18n="services.s4.text">Формирование устойчивой уверенности в себе.</p>
+        </div>
+        <div class="service-card">
+          <h3 data-i18n="services.s5.title">Кризисная помощь</h3>
+          <p data-i18n="services.s5.text">Поддержка в трудные периоды жизни.</p>
+        </div>
+        <div class="service-card">
+          <h3 data-i18n="services.s6.title">Онлайн консультации</h3>
+          <p data-i18n="services.s6.text">Работа из любой точки мира.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="section-title">
+        <p class="eyebrow" data-i18n="process.eyebrow">Как это устроено</p>
+        <h2 data-i18n="process.title">Путь консультации</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="step">
+          <span>1</span>
+          <h4 data-i18n="process.p1">Запись</h4>
+        </div>
+        <div class="step">
+          <span>2</span>
+          <h4 data-i18n="process.p2">Первая встреча</h4>
+        </div>
+        <div class="step">
+          <span>3</span>
+          <h4 data-i18n="process.p3">План работы</h4>
+        </div>
+        <div class="step">
+          <span>4</span>
+          <h4 data-i18n="process.p4">Регулярные консультации</h4>
+        </div>
+        <div class="step">
+          <span>5</span>
+          <h4 data-i18n="process.p5">Достижение целей</h4>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="section-title">
+        <p class="eyebrow" data-i18n="reviews.eyebrow">Отзывы</p>
+        <h2 data-i18n="reviews.title">Что говорят клиенты</h2>
+      </div>
+
+      <div class="review-grid">
+        <div class="review">
+          <span class="stars">★★★★★</span>
+          <p data-i18n="reviews.r1">Спасибо за поддержку и профессионализм.</p>
+        </div>
+        <div class="review">
+          <span class="stars">★★★★★</span>
+          <p data-i18n="reviews.r2">Консультации помогли лучше понять себя.</p>
+        </div>
+        <div class="review">
+          <span class="stars">★★★★★</span>
+          <p data-i18n="reviews.r3">Очень комфортная атмосфера.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-title">
+        <p class="eyebrow" data-i18n="contact.eyebrow">Контакты</p>
+        <h2 data-i18n="contact.title">Связаться со мной</h2>
+      </div>
+
+      <form id="contactForm">
+        <input type="text" id="name" data-i18n-ph="contact.name" placeholder="Ваше имя" required />
+        <input type="email" id="email" data-i18n-ph="contact.email" placeholder="Email" required />
+        <input type="tel" id="phone" data-i18n-ph="contact.phone" placeholder="Телефон" required />
+        <textarea id="message" data-i18n-ph="contact.message" placeholder="Сообщение" required></textarea>
+
+        <div class="ajuju">
+          <button type="submit" data-i18n="contact.submit">Отправить</button>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2026 <span data-i18n="footer.name">Ленара Кравченко</span></p>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
